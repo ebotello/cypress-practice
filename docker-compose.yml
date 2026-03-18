@@ -1,0 +1,25 @@
+version: "3.8"
+
+services:
+  cypress-run:
+    build: .
+    volumes:
+      - ./cypress/reports:/app/cypress/reports
+      - ./cypress/screenshots:/app/cypress/screenshots
+      - ./cypress/videos:/app/cypress/videos
+
+  cypress-smoke:
+    build: .
+    command: ["--browser", "chrome", "--env", "tags=@smoke"]
+    volumes:
+      - ./cypress/reports:/app/cypress/reports
+      - ./cypress/screenshots:/app/cypress/screenshots
+      - ./cypress/videos:/app/cypress/videos
+
+  cypress-regression:
+    build: .
+    command: ["--browser", "chrome", "--env", "tags=@regression"]
+    volumes:
+      - ./cypress/reports:/app/cypress/reports
+      - ./cypress/screenshots:/app/cypress/screenshots
+      - ./cypress/videos:/app/cypress/videos

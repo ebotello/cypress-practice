@@ -1,0 +1,12 @@
+{
+  "postPayload": {
+    "name": "Eilyn Botello",
+    "role": "QA Automation Engineer",
+    "framework": "Cypress"
+  },
+  "queryParams": "language=es&framework=cypress",
+  "customHeaders": {
+    "X-Custom-Header": "qa-test-value",
+    "X-Request-Id": "test-12345"
+  }
+}

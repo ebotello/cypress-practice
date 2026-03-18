@@ -1,0 +1,12 @@
+{
+  "validUser": {
+    "name": "Test User",
+    "email": "test@example.com",
+    "username": "testuser"
+  },
+  "validPost": {
+    "title": "Test Post",
+    "body": "Test body content",
+    "userId": 1
+  }
+}

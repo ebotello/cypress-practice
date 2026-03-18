@@ -1,0 +1,22 @@
+{
+  "name": "testqa-eilyn-api",
+  "version": "1.0.0",
+  "description": "API Testing framework con Cypress + Cucumber BDD + Page Object Model",
+  "scripts": {
+    "cy:open": "cypress open",
+    "cy:run": "cypress run",
+    "cy:run:tags": "cypress run --env tags=@smoke",
+    "test": "cypress run --browser chrome"
+  },
+  "devDependencies": {
+    "@badeball/cypress-cucumber-preprocessor": "^20.1.2",
+    "@bahmutov/cypress-esbuild-preprocessor": "^2.2.3",
+    "cypress": "^13.15.0",
+    "multiple-cucumber-html-reporter": "^3.7.0"
+  },
+  "cypress-cucumber-preprocessor": {
+    "stepDefinitions": "cypress/e2e/step_definitions/**/*.js",
+    "filterSpecs": true,
+    "omitFiltered": true
+  }
+}
